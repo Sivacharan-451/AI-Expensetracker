@@ -1,38 +1,43 @@
-AI Expense Categorizer
-A Python-based expense tracking application that uses machine learning
-to automatically categorize expenses and provides a dashboard to review
-and analyze spending.
-Features
-- Predicts an expense category from its description using a machine
-  learning model
-- Displays the model's prediction confidence
-- Saves expense records in a SQLite database
-- Add, edit, and delete expenses
-- Filter expenses by category and date range
-- Dashboard metrics, including total expenses, transaction count,
-  average expense, and highest-spending category
-- Visualizations for category distribution and monthly spending
-- Download filtered expense records as a CSV file
-Technologies Used
-- Python
-- Streamlit
-- Pandas
-- Scikit-learn
-- SQLite
-- Matplotlib
-Expense Categories
-The model is trained to classify expenses into these categories:
-- Food
-- Travel
+FinTrack AI – Intelligent Expense Tracker
 
-AI-Expensetracker/
-├── .venv/              # Python virtual environment
-├── app.py              # Streamlit application and ML prediction
-├── expenses.csv        # Training data for the categorization model
-├── test_model.py       # Model evaluation script
-├── database.py         # SQLite database operations
-├── expenses.db         # Local expense database (created by the app)
-└── .gitignore          # Files excluded from Git
-- Shopping
-- Bills
-- Entertainment
+📌 Project Overview
+
+FinTrack AI is an intelligent expense tracking application designed to help users manage, monitor, and analyze their personal financial activities. The application provides expense categorization, spending analysis, and financial insights to support better money management and informed financial decisions.
+
+🎯 Project Objectives
+
+Track and manage daily expenses.
+
+Categorize transactions for better financial organization.
+
+Analyze spending patterns and financial trends.
+
+Generate meaningful insights from expense data.
+
+Help users understand their spending habits.
+
+✨ Key Features
+
+Expense Management: Record, update, and manage financial transactions.
+
+Expense Categorization: Organize expenses into relevant categories.
+
+Spending Analysis: Analyze spending patterns and trends.
+
+Data Visualization: Display financial information through charts and graphs.
+
+Financial Insights: Provide useful insights into spending behavior.
+
+🛠️ Technologies Used
+
+Programming Language: Python
+
+Data Processing: Pandas, NumPy
+
+Machine Learning / AI: [Actual libraries or AI model used]
+
+Database: [Actual database]
+
+Dashboard / Frontend: [Streamlit or actual framework]
+
+Development Tools: VS Code, Git, GitHub
